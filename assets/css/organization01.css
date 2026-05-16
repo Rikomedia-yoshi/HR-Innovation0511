@@ -1,0 +1,422 @@
+@charset "UTF-8";
+/* ============================================================
+   Organization — Page-specific styles
+   BEM naming: .organization__[element]
+   ============================================================ */
+/* ============================================================
+   CONCEPT AREA
+   ============================================================ */
+.organization__team-arrow {
+  max-width: 968px;
+  margin: 64px auto 0;
+  text-align: center;
+}
+
+.organization__team-arrow img {
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* ============================================================
+   SECTION　幅 1235px
+   ============================================================ */
+.organization__section {
+  max-width: 1234px;
+  margin: 0 auto;
+  padding: 80px 0px;
+}
+
+/* ============================================================
+   ARROW BAND : 背景画像に3枠テキスト重ね
+   （大1〜大3共通。画像は各セクションで差し替え）
+   ============================================================ */
+.organization__arrow-band {
+  position: relative;
+  max-width: 1234px;
+  margin: 0 auto 40px;
+}
+
+.organization__arrow-band-bg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.organization__arrow-band-inner {
+  position: absolute;
+  inset: 0;
+  /* 左端の丸アイコン領域（約16%）を除いた右側を3等分して横並び */
+  padding-left: 16%;
+  display: flex;
+  align-items: center;
+}
+
+.organization__arrow-band-text {
+  flex: 1;
+  font-family: var(--font-ja);
+  color: var(--mono-800);
+  text-align: left;
+  padding-left: 24px;
+}
+
+.organization__arrow-band-title {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.4px;
+  margin-bottom: 4px;
+}
+
+.organization__arrow-band-desc {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+}
+
+/* ============================================================
+   BOX : 1020幅 #CCEC86 3px外線ボックス
+   アイコン3カラム（アイコン+JA見出し左・箇条書きリスト右）
+   ============================================================ */
+.organization__box {
+  max-width: 1020px;
+  margin: 80px auto 0;
+  padding: 24px 16px;
+  background: #fff;
+  border: 3px solid var(--org-lightest);
+  box-sizing: border-box;
+}
+
+.organization__box-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+}
+
+.organization__box-list > li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 0 12px;
+}
+
+/* ---------- 各カラム 左側：アイコン（画像内にJA文字含む） ---------- */
+.organization__box-heading {
+  flex-shrink: 0;
+}
+
+.organization__box-icon {
+  width: 48px;
+  height: auto;
+  display: block;
+}
+
+/* ---------- 各カラム 右側：箇条書きリスト ---------- */
+.organization__box-item-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.organization__box-item-list li {
+  position: relative;
+  padding-left: 12px;
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.85;
+  letter-spacing: -0.6px;
+  color: var(--mono-800);
+}
+
+.organization__box-item-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 11px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--listicon-color, var(--mono-500));
+}
+
+/* ---------- リストアイコンのドットカラー（カラム別） ---------- */
+.organization__box-list > li:nth-child(1) {
+  --listicon-color: var(--org-hover);
+}
+
+.organization__box-list > li:nth-child(2) {
+  --listicon-color: var(--talent02);
+}
+
+.organization__box-list > li:nth-child(3) {
+  --listicon-color: var(--engage02-lighter);
+}
+
+/* ============================================================
+   SECTION 大4 : 動画セクション
+   見出しカラー #CCEC86 / 964px iframe枠
+   ============================================================ */
+.organization__section--movie {
+  padding-bottom: 120px;
+}
+
+/* 見出しの下線カラー上書き */
+.organization__movie-heading {
+  --section-accent: var(--org-lightest);
+}
+
+/* 動画フレーム (964px, 16/9) */
+.organization__movie-frame {
+  max-width: 964px;
+  margin: 0 auto;
+  aspect-ratio: 16/9;
+  background: var(--mono-100);
+  overflow: hidden;
+}
+
+.organization__movie-frame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+/* ============================================================
+   SECTION 大5 : マネジメント層向け研修プログラム
+   ============================================================ */
+.organization__section--training {
+  padding-bottom: 180px;
+}
+
+/* 大5 見出し（左寄せ 24px + フラット下線） */
+.organization__training-heading {
+  max-width: 960px;
+  margin: 0 auto 40px;
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.organization__training-heading span {
+  display: inline-block;
+  padding-bottom: 4px;
+  border-bottom: 1px solid var(--mono-300);
+}
+
+/* サブ見出し（矢印アイコン + テキスト） */
+.organization__training-subheading {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 960px;
+  margin: 0 auto 12px;
+  font-family: var(--font-ja);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.organization__training-subheading-icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: auto;
+}
+
+/* 説明文 */
+.organization__training-lead {
+  max-width: 960px;
+  margin: 0 auto 24px;
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+/* 研修プログラム表 */
+.organization__training-table {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 12px;
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: 20px;
+  border: 1px solid var(--mono-500);
+  box-sizing: border-box;
+}
+
+/* 左カラム：階層ラベル（緑の箱） */
+.organization__training-tier {
+  background: var(--org-lightest);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-ja);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  padding: 8px;
+}
+
+/* 右カラム：研修枠グループ */
+.organization__training-programs {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* 研修枠の行（1列フルの場合は単独、2列の場合はflex横並び） */
+.organization__training-row {
+  display: grid;
+  gap: 8px;
+}
+
+.organization__training-row--1col {
+  grid-template-columns: 1fr;
+}
+
+.organization__training-row--2col {
+  grid-template-columns: 1fr 1fr;
+}
+
+/* 研修枠 個別 */
+.organization__training-item {
+  background: var(--org-bg);
+  padding: 8px;
+  text-align: center;
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.organization__training-item-note {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+/* ============================================================
+   SECTION 大6 : 研修センター マネジメント層向け講座
+   （見出しは大5の .organization__training-heading 等を再利用）
+   ============================================================ */
+.organization__section--center {
+  padding-bottom: 180px;
+}
+
+/* 講座表（4カラム） */
+.organization__center-table {
+  width: 960px;
+  max-width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  align-items: start;
+  border: 1px solid var(--mono-500);
+  box-sizing: border-box;
+}
+
+/* カラム（カラム間に縦点線） */
+.organization__center-column {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 8px;
+  align-self: start;
+  border-right: 1px dashed var(--mono-500);
+}
+
+.organization__center-column:last-child {
+  border-right: none;
+}
+
+/* カラムのカテゴリ見出し */
+.organization__center-category {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 8px;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+}
+
+/* カテゴリ区切り（同じカラム内で2つ目以降のカテゴリの上に横点線） */
+.organization__center-category--divided {
+  margin-top: 8px;
+  padding-top: 16px;
+  border-top: 1px dashed var(--mono-500);
+}
+
+/* 講座カード */
+.organization__center-card {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 講座カードのコードラベル（濃緑） */
+.organization__center-card-code {
+  background: var(--org-lightest);
+  padding: 4px 8px;
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+/* 講座カードの本文（薄緑） */
+.organization__center-card-body {
+  background: var(--org-bg);
+  padding: 4px 8px;
+  font-family: var(--font-ja);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  flex: 1;
+}
+
+.organization__wrap {
+  margin-top: 80px;
+}
+
+/* 関連リンク */
+.organization__center-links {
+  max-width: 960px;
+  margin: 24px auto 0;
+}
+
+.organization__center-links-label {
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 4px;
+}

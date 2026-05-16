@@ -1,0 +1,41 @@
+@charset "UTF-8";
+/* ============================================================
+   Index — Page-specific styles
+   BEM naming: .index__[element]
+   ============================================================ */
+.strategy-index {
+  background-color: var(--mono-100);
+}
+
+/* ============================================================
+   BREADCRUMB
+   ============================================================ */
+.strategy-index__breadcrumb {
+  margin: 64px auto;
+}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.index__hero-inner {
+  max-width: 1234px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.index__hero-lead {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  padding-top: 64px;
+}
+
+/* ============================================================
+   GRID SECTION
+   ============================================================ */
+.index__grid-section {
+  padding: 0 0 80px;
+}

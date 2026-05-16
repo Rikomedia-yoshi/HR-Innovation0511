@@ -1,0 +1,418 @@
+@charset "UTF-8";
+
+/* ============================================================
+   Talent Vol.1 — Page-specific styles
+   BEM naming: .talent01__[element]
+   ============================================================ */
+/* ---------- Subtitle spacing override ---------- */
+.talent01__values-card .strategy-common__subtitle,
+.talent01__development .strategy-common__subtitle {
+    margin-bottom: 10px;
+}
+
+/* ============================================================
+   ARROW BANNER SECTION
+   ============================================================ */
+.talent01__arrow-section {
+    position: relative;
+    max-width: 1002px;
+    margin: 0 auto 161px;
+    padding-top: 40px;
+}
+
+.talent01__arrow-illust {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    margin-bottom: -25px;
+    margin-left: 22px;
+}
+
+.talent01__arrow-illust img {
+    width: 380px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.talent01__arrow-wrap {
+    position: relative;
+    z-index: 1;
+    display: flex;
+}
+
+.talent01__arrow-item {
+    background: var(--mono-800);
+    color: #fff;
+    padding: 40px 24px 40px 80px;
+    min-height: 172px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    clip-path: polygon(0 0, calc(100% - 40px) 0, 100% 50%, calc(100% - 40px) 100%, 0 100%, 40px 50%);
+    margin-left: -40px;
+}
+
+.talent01__arrow-item:first-child {
+    margin-left: 0;
+}
+
+.talent01__arrow-item:nth-child(2) {
+    background: var(--mono-500);
+}
+
+.talent01__arrow-title {
+    font-family: var(--font-ja);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: #fff;
+    margin-bottom: 11px;
+}
+
+.talent01__arrow-desc {
+    font-family: var(--font-ja);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: -0.4px;
+    color: #fff;
+}
+
+/* ============================================================
+   POLICY TEXT
+   ============================================================ */
+.talent01__policy-text {
+    text-align: center;
+    max-width: 796px;
+    margin: 40px auto;
+    font-family: var(--font-ja);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.7;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+/* ============================================================
+   WHITE CARD BASE
+   ============================================================ */
+.talent01__values-card,
+.talent01__development {
+    background: #fff;
+    text-align: center;
+    max-width: 963px;
+    margin: 0 auto;
+    padding: 64px 56px 56px;
+}
+
+.talent01__values-lead {
+    font-family: var(--font-ja);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.7;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.talent01__values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 280px);
+    gap: 0;
+    justify-content: center;
+}
+
+.talent01__values-item {
+    text-align: left;
+}
+
+.talent01__values-item:nth-child(3) {
+    margin-left: 14px;
+}
+
+.talent01__values-icon-row {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.talent01__values-icon-row img {
+    height: 48px;
+    width: auto;
+    display: inline-block;
+}
+
+.talent01__values-list {
+    list-style: none;
+    padding: 0;
+}
+
+
+.talent01__values-list li {
+    position: relative;
+    padding-left: 12px;
+    font-family: var(--font-ja);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    margin-bottom: 12px;
+}
+
+.talent01__values-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.talent01__values-item:nth-child(1) .talent01__values-list li::before {
+    background: var(--org-hover);
+}
+
+.talent01__values-item:nth-child(2) .talent01__values-list li::before {
+    background: var(--talent02);
+}
+
+.talent01__values-item:nth-child(3) .talent01__values-list li::before {
+    background: var(--engage02-lighter);
+}
+
+/* ============================================================
+   DEVELOPMENT SECTION
+   ============================================================ */
+.talent01__development {
+    margin-top: 33px;
+}
+
+.talent01__development-lead {
+    font-family: var(--font-ja);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.7;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.talent01__development-diagram {
+    text-align: center;
+}
+
+.talent01__development-diagram img {
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* ============================================================
+   MHI UNIVERSITY LINK
+   ============================================================ */
+.talent01__mhi-link {
+    text-align: center;
+    margin: 56px auto 0;
+}
+
+/* padding-bottom override (bg-image underline → border-bottom via ext-link) */
+.talent01__mhi-link .strategy-common__ext-link {
+    padding-bottom: 4px;
+}
+
+/* ============================================================
+   CAREER SUPPORT SECTION
+   ============================================================ */
+.talent01__career-support {
+    padding: 180px 40px 80px;
+}
+
+.talent01__career-support .strategy-common__section-heading {
+    margin-bottom: 40px;
+}
+
+.talent01__career-support-box {
+    background: var(--mono-100);
+    max-width: 1001px;
+    margin: 0 auto;
+    padding: 56px 200px 56px;
+}
+
+.talent01__career-support-lead {
+    font-family: var(--font-ja);
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.55;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.talent01__career-support-diagram {
+    text-align: center;
+}
+
+.talent01__career-support-diagram img {
+    width: 585px;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* ============================================================
+   PLANNING / LEARNING / CHALLENGING SECTIONS
+   ============================================================ */
+.talent01__planning,
+.talent01__learning,
+.talent01__challenging {
+    padding: 80px 24px;
+}
+
+/* ---------- Card grid ---------- */
+.talent01__card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.talent01__card-grid--learning {
+    grid-template-columns: 1fr 1fr;
+}
+
+.talent01__card-grid-left {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* ---------- Individual card ---------- */
+.talent01__card {
+    background: #fff;
+    border: 3px solid var(--talent01-light);
+    padding: 24px 24px 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.talent01__card--flow .talent01__card-body {
+    flex: none;
+}
+
+.talent01__card--flow .talent01__card-links {
+    margin-top: 0;
+}
+
+.talent01__card-sub {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-family: var(--font-ja);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--talent01-light);
+    margin-bottom: 16px;
+}
+
+.talent01__card-chevron {
+    width: 15px;
+    height: 14px;
+    flex-shrink: 0;
+}
+
+.talent01__card-title {
+    font-family: var(--font-ja);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    margin-bottom: 24px;
+}
+
+.talent01__card-body {
+    font-family: var(--font-ja);
+    font-size: 17px;
+    font-weight: 300;
+    line-height: 1.55;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    margin-bottom: 24px;
+    flex: 1;
+}
+
+.talent01__card-body p {
+    margin-bottom: 16px;
+}
+
+.talent01__card-body p:last-child {
+    margin-bottom: 0;
+}
+
+.talent01__card-links {
+    margin-top: auto;
+}
+
+/* card-link margin override (base style is strategy-common__ext-link) */
+.talent01__card-links .strategy-common__ext-link {
+    margin-right: 16px;
+    margin-bottom: 8px;
+}
+
+.talent01__card-link-label {
+    font-family: var(--font-ja);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    margin-bottom: 8px;
+}
+
+.talent01__card-link-group {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 4px;
+}
+
+/* ============================================================
+   FULL-WIDTH DIAGRAM (training chart — no background)
+   ============================================================ */
+.talent01__diagram-section {
+    padding: 0 24px 140px;
+}
+
+.talent01__diagram-full {
+    max-width: 1234px;
+    text-align: center;
+}
+
+.talent01__diagram-full img {
+    width: 100%;
+    height: auto;
+}
+
+/* ============================================================
+   DIAGRAM BOX (challenging flow — full-width gray background,
+   image centered at 1001px)
+   ============================================================ */
+.talent01__diagram-box {
+    background: var(--mono-100);
+    margin: 120px;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.talent01__diagram-box img {
+    max-width: 700px;
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}

@@ -1,0 +1,927 @@
+/* ============================================================
+   Strategy Common — Shared styles for all strategy pages
+   BEM naming: .strategy-common__[element]
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --mono-900: #112229;
+    --mono-800: #223E4A;
+    --mono-500: #829FA8;
+    --mono-300: #C4CED2;
+    --mono-100: #e7eded;
+    --main-red: #df0615;
+    --engage01: #00A0B7;
+    --engage01-light: #6ED9E8;
+    --engage01-lighter: #a6e5ee;
+    --engage01-bg: #a6e5ee;
+    --talent01: #FF8B7B;
+    --talent01-light: #FE9E91;
+    --talent01-hover: #FF806F;
+    --talent02: #f6bb17;
+    --talent02-light: #fdd258;
+    --talent02-hover: #f6bb17;
+    --talent02-bg: #FFF1C9;
+    --talent03: #DE70DF;
+    --talent03-lighter: #EBBFEF;
+    --talent03-hover: #e8a1ee;
+    --talent03-light: #FDEFFE;
+    --talent03-bg: #FEF8FF;
+    --org-lightest: #ccec86;
+    --org-hover: #B7E05D;
+    --org-bg: #EBFCC7;
+    --engage01-hover: #6ED9E8;
+    --engage02: #2C60CC;
+    --engage02-lighter: #ADC4F4;
+    --engage02-hover: #86AAF4;
+    --engage02-bg: #E6EEFE;
+    --leader-light: #cab8f1;
+    --leader-hover: #B69CEE;
+    --leader-bg: #F6F1FF;
+    --leader-card-bg: #EDE4FF;
+    --resp-light: #ABEAC2;
+    --resp-hover: #68dd93;
+    --resp-bg: #E4F5EA;
+    --max-width: 1234px;
+    --font-ja: "Hiragino Kaku Gothic ProN", "ヒラギノ角ゴ ProN", "Hiragino Sans", "Yu Gothic", "メイリオ", sans-serif;
+    --font-en: "DIN Next LT Pro", "DIN Alternate", "Space Grotesk", sans-serif;
+    --font-num: "Space Grotesk", "DIN Next LT Pro", sans-serif;
+}
+
+/* ---------- Reset ---------- */
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-ja);
+    color: var(--mono-800);
+    background: #ffffff;
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Override _reset.css: * { line-height: 1 } and
+   h1-h6,p { font-weight: normal } which strip
+   inherited line-height/font-weight from child elements. */
+.strategy-common__container,
+.strategy-common__container *,
+.strategy-common__kv,
+.strategy-common__kv * {
+    line-height: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    font-weight: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+ul,
+ol {
+    list-style: none;
+}
+
+/* ============================================================
+   CONTAINER
+   ============================================================ */
+.strategy-common__container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+/* ============================================================
+   KV HERO (shared across all 9 strategy pages)
+   KV sits OUTSIDE .strategy-common__container so the theme
+   background color spans full viewport width.
+   The hero-bg image (which already contains the page icon)
+   is placed inside kv-inner with absolute positioning.
+   ============================================================ */
+.strategy-common__kv {
+    position: relative;
+    width: 100%;
+}
+
+.strategy-common__kv-inner {
+    position: relative;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 24px 40px 0 56px;
+    aspect-ratio: 1234 / 338;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.strategy-common__kv-bg {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right top;
+    z-index: 0;
+}
+
+.strategy-common__kv-num,
+.strategy-common__kv-title-block {
+    position: relative;
+    z-index: 1;
+}
+
+.strategy-common__kv-num {
+    font-family: var(--font-num);
+    font-size: 100px;
+    font-weight: 400;
+    line-height: 1;
+    color: #fff;
+    margin-bottom: auto;
+}
+
+.strategy-common__kv-title-block {
+    padding-bottom: 40px;
+}
+
+.strategy-common__kv-title {
+    font-family: var(--font-en);
+    font-size: 56px;
+    font-weight: 500;
+    line-height: 1;
+    color: var(--mono-800);
+    letter-spacing: -0.4px;
+}
+
+.strategy-common__kv-vol {
+    font-family: var(--font-en);
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--mono-800);
+    letter-spacing: -0.4px;
+    margin-left: 8px;
+}
+
+.strategy-common__kv-subtitle {
+    font-family: var(--font-ja);
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--mono-800);
+    letter-spacing: -0.4px;
+    margin-top: 4px;
+}
+
+/* KV theme colors */
+.strategy-common__kv--talent01 {
+    background: var(--talent01-light);
+}
+
+.strategy-common__kv--talent02 {
+    background: var(--talent02-light);
+}
+
+.strategy-common__kv--talent03 {
+    background: var(--talent03-lighter);
+}
+
+.strategy-common__kv--org {
+    background: var(--org-lightest);
+}
+
+.strategy-common__kv--engage01 {
+    background: var(--engage01-lighter);
+}
+
+.strategy-common__kv--engage02 {
+    background: var(--engage02-lighter);
+}
+
+.strategy-common__kv--leader {
+    background: var(--leader-light);
+}
+
+.strategy-common__kv--responsibility {
+    background: var(--resp-light);
+}
+
+/* ============================================================
+   BREADCRUMB
+   ============================================================ */
+.strategy-common__breadcrumb {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 40px 40px 12px 64px;
+    font-size: 16px;
+    color: var(--mono-500);
+}
+
+.strategy-common__breadcrumb a {
+    color: var(--mono-500);
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+
+.strategy-common__breadcrumb a:hover {
+    color: var(--mono-800);
+}
+
+.strategy-common__breadcrumb-sep {
+    margin: 0 12px;
+    color: var(--mono-500);
+}
+
+/* ============================================================
+   CONCEPT AREA (gray triangle background)
+   ============================================================ */
+.strategy-common__concept-area {
+    background: var(--mono-100);
+    padding-bottom: 180px;
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12vw), 50% 100%, 0 calc(100% - 12vw));
+    margin-bottom: 0;
+}
+
+/* ============================================================
+   STATEMENT (shared intro: EN title + JA sub + bracket copy + body)
+   ============================================================ */
+.strategy-common__statement {
+    text-align: center;
+    padding: 80px 24px 40px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.strategy-common__statement-title {
+    font-family: var(--font-en);
+    font-size: 64px;
+    font-weight: 500;
+    line-height: 1;
+    color: var(--mono-800);
+    letter-spacing: -0.4px;
+    margin-bottom: 4px;
+}
+
+.strategy-common__statement-sub {
+    font-family: var(--font-ja);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--main-red);
+    margin-bottom: 32px;
+}
+
+.strategy-common__statement-bracket {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.strategy-common__statement-bracket-text {
+    font-family: var(--font-ja);
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: var(--mono-800);
+    letter-spacing: -0.4px;
+    text-align: center;
+}
+
+.strategy-common__bracket-left,
+.strategy-common__bracket-right {
+    flex-shrink: 0;
+    width: 40px;
+    height: 110px;
+}
+
+.strategy-common__statement-body {
+    font-family: var(--font-ja);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.7;
+    color: var(--mono-800);
+    text-align: center;
+    letter-spacing: -0.4px;
+}
+
+.strategy-common__statement-body p + p {
+    margin-top: 1.7em;
+}
+
+/* ============================================================
+   SECTION HEADING (H3 with underline accent)
+   Usage: Set --section-accent on parent to change underline color.
+   ============================================================ */
+.strategy-common__section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.strategy-common__section-heading-text {
+    display: inline-block;
+    font-family: var(--font-ja);
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+.strategy-common__section-heading-text::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 8px;
+    background: var(--section-accent, var(--mono-300));
+    clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%);
+    margin-top: 4px;
+}
+
+/* Section lead text (below heading, bold) */
+.strategy-common__section-lead {
+    text-align: center;
+    max-width: 888px;
+    margin: 0 auto 40px;
+    font-family: var(--font-ja);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.65;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+/* Section body text (below heading, light) */
+.strategy-common__section-body {
+    text-align: center;
+    max-width: 888px;
+    margin: 0 auto 40px;
+    font-family: var(--font-ja);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1.5;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+.strategy-common__section-desc {
+    text-align: center;
+    font-size: 14px;
+    line-height: 2;
+    color: var(--mono-800);
+    margin-bottom: 40px;
+}
+
+/* ============================================================
+   ARROW BANNER (e.g. 三菱重工グループ 人材育成方針 / MHIの人事評価制度)
+   Shared arrow-shaped banner with text. Used across 4 pages.
+   ============================================================ */
+.strategy-common__arrow-banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 824px;
+    height: 54px;
+    margin: 0 auto 56px;
+    background: var(--mono-300);
+    clip-path: polygon(0 50%, 15px 0, calc(100% - 15px) 0, 100% 50%, calc(100% - 15px) 100%, 15px 100%);
+    font-family: var(--font-ja);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    text-align: center;
+}
+
+/* ============================================================
+   TAG (red text label)
+   ============================================================ */
+.strategy-common__tag {
+    display: inline-block;
+    color: var(--main-red);
+    font-family: var(--font-ja);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 150%;
+    letter-spacing: -0.4px;
+}
+
+/* ============================================================
+   DIVIDER (hr between main content and common footer sections)
+   ============================================================ */
+.strategy-common__divider {
+    width: var(--max-width);
+    height: 1px;
+    background: var(--mono-300);
+    border: none;
+    margin: 0 auto;
+}
+
+/* ============================================================
+   VOICES SECTION
+   ============================================================ */
+.strategy-common__voices {
+    padding: 40px 0;
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.strategy-common__voices-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.strategy-common__voices-heading h2 {
+    font-family: var(--font-ja);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 100%;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+.strategy-common__voices-list {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.strategy-common__voice-card-thumb {
+    width: 100%;
+    aspect-ratio: 16/10;
+    background: var(--mono-300);
+    overflow: hidden;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--mono-500);
+    font-size: 13px;
+    position: relative;
+}
+
+.strategy-common__voice-card-new {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 44px;
+    height: 34px;
+    background: url("/assets/images/common/new-badge.svg") no-repeat center / contain;
+    color: #fff;
+    font-family: var(--font-en);
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+}
+
+.strategy-common__voice-card-title {
+    font-family: var(--font-ja);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 165%;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    margin-bottom: 2px;
+    transition: color 0.2s;
+}
+
+.strategy-common__voice-card-date {
+    font-family: var(--font-en);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 100%;
+    letter-spacing: -0.4px;
+    color: var(--mono-500);
+    margin-bottom: 8px;
+}
+
+.strategy-common__voice-card-text {
+    font-family: var(--font-ja);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 150%;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    transition: color 0.2s;
+}
+
+/* Hover: text -> sub color (#829FA8), tag -> 60% opacity */
+.strategy-common__voice-card:hover .strategy-common__voice-card-title,
+.strategy-common__voice-card:hover .strategy-common__voice-card-text {
+    color: var(--mono-500);
+}
+
+.strategy-common__voice-card:hover .strategy-common__voice-card-new {
+    opacity: 0.6;
+}
+
+/* ============================================================
+   STRATEGY BANNERS
+   ============================================================ */
+.strategy-common__strategy {
+    background: var(--mono-100);
+    padding: 56px 40px 40px;
+    margin-top: 30px;
+}
+
+.strategy-common__strategy-inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.strategy-common__strategy-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.strategy-common__strategy-heading h2 {
+    font-family: var(--font-en);
+    font-size: 40px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+.strategy-common__strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 10px;
+    row-gap: 10px;
+}
+
+/* 各行の最後（4番目・8番目）は右マージンなし */
+.strategy-common__strategy-grid > :nth-child(4n) {
+    margin-right: 0;
+}
+
+.strategy-common__banner {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 12px;
+    min-height: 140px;
+    transition: background 0.2s;
+    overflow: visible;
+}
+
+.strategy-common__banner:hover .strategy-common__banner-title,
+.strategy-common__banner:hover .strategy-common__banner-vol,
+.strategy-common__banner:hover .strategy-common__banner-desc {
+    color: var(--mono-900);
+}
+
+.strategy-common__banner-num {
+    font-family: var(--font-num);
+    font-size: 40px;
+    font-weight: 400;
+    color: #fff;
+    line-height: 100%;
+    margin-bottom: auto;
+}
+
+.strategy-common__banner-title {
+    font-family: var(--font-en);
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 100%;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    transition: color 0.2s;
+}
+
+.strategy-common__banner-vol {
+    font-size: 12px;
+    font-weight: 600;
+    margin-left: 2px;
+    transition: color 0.2s;
+}
+
+.strategy-common__banner-desc {
+    font-family: var(--font-ja);
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 130%;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    transition: color 0.2s;
+}
+
+.strategy-common__banner-arrow {
+    position: absolute;
+    right: 16px;
+    bottom: 16px;
+    width: 30px;
+    height: 30px;
+    display: block;
+    color: currentColor;
+}
+
+.strategy-common__banner-icon {
+    position: absolute;
+    top: -4px;
+    right: 8px;
+    width: 74px;
+    height: auto;
+    transition: transform 0.2s;
+}
+
+.strategy-common__banner:hover .strategy-common__banner-icon {
+    transform: scale(1.1);
+}
+
+/* 05 Engage01, 06 Engage02, 07 Leader — smaller icon */
+.strategy-common__banner--engage01 .strategy-common__banner-icon,
+.strategy-common__banner--engage02 .strategy-common__banner-icon,
+.strategy-common__banner--leader .strategy-common__banner-icon {
+    width: 58px;
+}
+
+/* Banner theme colors */
+.strategy-common__banner--talent01 {
+    background: var(--talent01-light);
+}
+
+.strategy-common__banner--talent02 {
+    background: var(--talent02-light);
+}
+
+.strategy-common__banner--talent03 {
+    background: var(--talent03-lighter);
+}
+
+.strategy-common__banner--org {
+    background: var(--org-lightest);
+}
+
+.strategy-common__banner--engage01 {
+    background: var(--engage01-lighter);
+}
+
+.strategy-common__banner--engage02 {
+    background: var(--engage02-lighter);
+}
+
+.strategy-common__banner--leader {
+    background: var(--leader-light);
+}
+
+.strategy-common__banner--resp {
+    background: var(--resp-light);
+}
+
+.strategy-common__banner--talent01:hover {
+    background: var(--talent01-hover);
+}
+
+.strategy-common__banner--talent02:hover {
+    background: var(--talent02-hover);
+}
+
+.strategy-common__banner--talent03:hover {
+    background: var(--talent03-hover);
+}
+
+.strategy-common__banner--org:hover {
+    background: var(--org-hover);
+}
+
+.strategy-common__banner--engage01:hover {
+    background: var(--engage01-hover);
+}
+
+.strategy-common__banner--engage02:hover {
+    background: var(--engage02-hover);
+}
+
+.strategy-common__banner--leader:hover {
+    background: var(--leader-hover);
+}
+
+.strategy-common__banner--resp:hover {
+    background: var(--resp-hover);
+}
+
+
+/* ============================================================
+   CATEGORY HEADING (EN title + JA subtitle, left-aligned)
+   Used across talent01/02/03 etc.
+   ============================================================ */
+.strategy-common__category-heading {
+    margin-bottom: 60px;
+    padding-left: 5px;
+}
+
+.strategy-common__category-heading-en {
+    font-family: var(--font-en);
+    font-size: 64px;
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    margin-bottom: 4px;
+}
+
+.strategy-common__category-heading-ja {
+    font-family: var(--font-ja);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--main-red);
+}
+
+/* ============================================================
+   EXTERNAL LINK (blue text + underline + optional icon)
+   Usage: <a class="strategy-common__ext-link" href="..." target="_blank" rel="noopener">
+            テキスト <svg ...>...</svg>
+          </a>
+   ============================================================ */
+.strategy-common__ext-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-family: var(--font-ja);
+    font-size: 15px;
+    font-weight: 300;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--engage02);
+    text-decoration: none;
+    padding-bottom: 2px;
+    border-bottom: 1px solid var(--engage02);
+    transition: opacity 0.2s;
+}
+
+.strategy-common__ext-link:hover {
+    opacity: 0.7;
+}
+
+.strategy-common__ext-link-icon {
+    flex-shrink: 0;
+}
+
+.strategy-common__ext-link-icon {
+    width: 14px;
+    height: 14px;
+    display: inline-block;
+    margin-left: 4px;
+}
+
+/* ============================================================
+   SUBTITLE (24px heading with 1px gray underline)
+   Usage: <h4 class="strategy-common__subtitle">見出しテキスト</h4>
+   Center variant: add text-align: center on parent or override
+   ============================================================ */
+.strategy-common__subtitle {
+    display: inline-block;
+    font-family: var(--font-ja);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    padding-bottom: 4px;
+    background-image: linear-gradient(var(--mono-300), var(--mono-300));
+    background-size: 100% 1px;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+}
+
+/* ============================================================
+   PENTAGON NUMBER (arrow-shaped numbered badge)
+   Usage: <span class="strategy-common__pentagon-num">1</span>
+   Set --pentagon-color on element or parent to change bg color.
+   Size variants: default 32×39, --sm 21×24
+   ============================================================ */
+.strategy-common__pentagon-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    width: 32px;
+    height: 39px;
+    background: var(--pentagon-color, var(--mono-500));
+    color: #fff;
+    font-family: var(--font-num);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 0 100%);
+    padding-right: 4px;
+    /* 右に少しパディングを追加 */
+}
+
+.strategy-common__pentagon-num--sm {
+    width: 21px;
+    height: 20px;
+    font-size: 14px;
+    clip-path: polygon(0 0, calc(100% - 5px) 0, 100% 50%, calc(100% - 5px) 100%, 0 100%);
+}
+
+/* ============================================================
+   NOTE TEXT (small annotation / footnote)
+   Usage: <p class="strategy-common__note">※注釈テキスト</p>
+   ============================================================ */
+.strategy-common__note {
+    font-family: var(--font-ja);
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 1.5;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+/* ============================================================
+   UTILITY CLASSES
+   ============================================================ */
+
+/* Text Align */
+.text-left {
+    text-align: left;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.mt-8 {
+    margin-top: 8px;
+}
+
+.mt-16 {
+    margin-top: 16px;
+}
+
+.mt-24 {
+    margin-top: 24px;
+}
+
+.mt-40 {
+    margin-top: 40px;
+}
+
+.mb-8 {
+    margin-bottom: 8px;
+}
+
+.mb-16 {
+    margin-bottom: 16px;
+}
+
+.mb-24 {
+    margin-bottom: 24px;
+}
+
+.mb-40 {
+    margin-bottom: 40px;
+}
+
+.p-16 {
+    padding: 16px;
+}
+
+.p-24 {
+    padding: 24px;
+}
+
+.p-40 {
+    padding: 40px;
+}

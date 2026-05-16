@@ -1,0 +1,369 @@
+@charset "UTF-8";
+
+/* ============================================================
+   Talent Vol.3 — Page-specific styles
+   BEM naming: .talent03__[element]
+   ============================================================ */
+/* ---------- Subtitle spacing overrides ---------- */
+.talent03__subsection .strategy-common__subtitle {
+    margin-bottom: 24px;
+}
+
+.talent03__alumni-effect-header .strategy-common__subtitle {
+    margin-bottom: 32px;
+}
+
+/* ============================================================
+   CONCEPT-AREA CONTENT
+   ============================================================ */
+/* --- Lead text (below arrow-banner) --- */
+.talent03__lead-text {
+    text-align: center;
+    max-width: 711px;
+    margin: 0 auto 40px;
+    font-family: var(--font-ja);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1.7;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+/* --- Diamond diagram --- */
+.talent03__diamond-diagram {
+    max-width: 705px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.talent03__diamond-diagram img {
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* ============================================================
+   CUSTOM OVERRIDES
+   ============================================================ */
+/* 「人事評価制度の全体像」セクション前のバナーだけ余白多い */
+.talent03__eval-overview-banner {
+    margin: 80px 0 !important;
+}
+
+/* ============================================================
+   SECTION 1 — つながる採用
+   ============================================================ */
+.talent03__section-tsunagaru {
+    padding: 80px 40px 80px;
+}
+
+/* --- Category heading (つながる採用 — ピンク下線) --- */
+.talent03__category-title {
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.talent03__category-title-text {
+    display: inline-block;
+    font-family: var(--font-ja);
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+.talent03__category-title-text::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 8px;
+    background: var(--talent03-lighter);
+    clip-path: polygon(1.4% 0, 100% 0, 98.6% 100%, 0 100%);
+    margin-top: 4px;
+}
+
+/* --- Sub-section block (アルムナイネットワーク / ウェルカムバック採用) --- */
+.talent03__subsection {
+    max-width: 960px;
+    margin: 0 auto 80px;
+    text-align: center;
+}
+
+.talent03__subsection:last-child {
+    margin-bottom: 0;
+}
+
+/* --- Body text --- */
+.talent03__subsection-body {
+    max-width: 1000px;
+    margin: 0 auto 16px;
+    font-family: var(--font-ja);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.65;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+/* --- Image block --- */
+.talent03__subsection-image {
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.talent03__subsection-image img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ============================================================
+   ALUMNI EFFECT BOX (アルムナイネットワークの効果 — CSS版)
+   ============================================================ */
+.talent03__alumni-effect {
+    max-width: 960px;
+    margin: 56px auto;
+    background: var(--mono-100);
+    padding: 40px;
+}
+
+.talent03__alumni-effect-header {
+    text-align: center;
+}
+
+.talent03__alumni-effect-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px;
+}
+
+.talent03__alumni-effect-card {
+    background: var(--mono-800);
+    color: #fff;
+    padding: 24px 16px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 120px;
+}
+
+.talent03__alumni-effect-card-title {
+    display: inline-block;
+    font-family: var(--font-ja);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: #fff;
+    padding-bottom: 4px;
+    border-bottom: 1px dashed var(--mono-500);
+    margin: 0 auto 16px;
+}
+
+.talent03__alumni-effect-card-desc {
+    font-family: var(--font-ja);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: -0.4px;
+    color: #fff;
+}
+
+/* ============================================================
+   ALUMY BOX (ウェルカムバック専用サイト でできること)
+   ============================================================ */
+.talent03__alumy-wrap {
+    max-width: 800px;
+    margin: 40px auto 8px;
+}
+
+.talent03__alumy-box {
+    background: var(--talent03-light);
+    padding: 40px 0 40px 56px;
+    text-align: left;
+}
+
+.talent03__alumy-box-title {
+    display: inline-block;
+    font-family: var(--font-ja);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--talent03);
+    margin-bottom: 24px;
+}
+
+.talent03__alumy-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.talent03__alumy-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.talent03__alumy-item-text {
+    font-family: var(--font-ja);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+/* ============================================================
+   SECTION 2 — 薦める採用
+   ============================================================ */
+.talent03__section-susumeru {
+    padding: 80px 40px 180px;
+}
+
+/* --- MyRefer box (same structure as Alumy box) --- */
+.talent03__myrefer-box {
+    max-width: 800px;
+    margin: 56px auto 8px;
+    background: var(--talent03-light);
+    padding: 40px 56px;
+    text-align: left;
+}
+
+.talent03__myrefer-box-title {
+    display: inline-block;
+    font-family: var(--font-ja);
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--talent03);
+    margin-bottom: 24px;
+}
+
+.talent03__myrefer-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.talent03__myrefer-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.talent03__myrefer-item-text {
+    font-family: var(--font-ja);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+.talent03__myrefer-note a {
+    color: var(--engage02);
+    text-decoration: underline;
+    transition: opacity 0.2s;
+}
+
+.talent03__myrefer-note a:hover {
+    opacity: 0.7;
+}
+
+/* ============================================================
+   REFERRAL OVERVIEW (制度概要 — table)
+   ============================================================ */
+.talent03__referral-overview {
+    margin: 140px auto 80px;
+}
+
+.talent03__referral-overview-title {
+    font-family: var(--font-ja);
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    margin-bottom: 16px;
+    text-align: left;
+}
+
+.talent03__referral-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-top: 1px solid var(--mono-300);
+    border-bottom: 1px solid var(--mono-300);
+}
+
+.talent03__referral-table th,
+.talent03__referral-table td {
+    font-family: var(--font-ja);
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.5;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+    padding: 12px 16px;
+    text-align: left;
+    vertical-align: top;
+    border: none;
+    border-bottom: 1px solid var(--mono-300);
+}
+
+.talent03__referral-table tr:last-child th,
+.talent03__referral-table tr:last-child td {
+    border-bottom: none;
+}
+
+.talent03__referral-table tr:nth-child(odd) th,
+.talent03__referral-table tr:nth-child(odd) td {
+    background: var(--talent03-light);
+}
+
+.talent03__referral-table tr:nth-child(even) th,
+.talent03__referral-table tr:nth-child(even) td {
+    background: var(--talent03-bg);
+}
+
+.talent03__referral-table th {
+    width: 260px;
+    font-weight: 600;
+}
+
+/* Below-table link row */
+.talent03__referral-link-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+    font-family: var(--font-ja);
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.5;
+    letter-spacing: -0.4px;
+    color: var(--mono-800);
+}
+
+/* font-size override (14px vs common 15px) */
+.talent03__referral-link-row .strategy-common__ext-link {
+    font-size: 14px;
+}
+
+/* note内のリンクは親のフォントスタイルを継承 */
+.strategy-common__note .strategy-common__ext-link {
+    font-size: inherit;
+    font-weight: inherit;
+    font-family: inherit;
+    letter-spacing: inherit;
+    line-height: inherit;
+    color: inherit;
+}

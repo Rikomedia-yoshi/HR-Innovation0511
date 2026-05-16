@@ -1,0 +1,643 @@
+@charset "UTF-8";
+/* ============================================================
+   Responsibility — Page-specific styles
+   BEM naming: .responsibility__[element]
+   ============================================================ */
+/* --- Responsibility ページ固有カラー変数 --- */
+:root {
+  --resp-green: #33CB6B;
+  /* Figma実測値・テキスト用（step-card-label等） */
+}
+
+/* ============================================================
+   OVERVIEW SECTION (HR Innovation 2030 全体像)
+   ============================================================ */
+.responsibility__overview {
+  padding: 140px 0 64px;
+}
+
+.responsibility__overview-inner {
+  max-width: 1234px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* --- 見出し画像 --- */
+.responsibility__title-image {
+  text-align: center;
+  margin-bottom: 37px;
+}
+
+.responsibility__title-image img {
+  width: 100%;
+  height: auto;
+}
+
+.responsibility__title-image--second {
+  margin-top: 38px;
+  margin-bottom: 81px;
+}
+
+/* ============================================================
+   4カラム カテゴリカード
+   (Engagement / Organization / Talent / Leadership)
+   ============================================================ */
+.responsibility__category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* カード全体：テーマ色の背景 + border */
+.responsibility__category-card {
+  border: 2px solid;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- 上部（イラスト表示エリア） --- */
+.responsibility__category-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 190px;
+}
+
+.responsibility__category-card-illust {
+  height: auto;
+  object-fit: contain;
+}
+
+/* イラストサイズ個別指定（幅のみ、高さはauto） */
+.responsibility__category-card--engage .responsibility__category-card-illust {
+  width: 100px;
+}
+
+.responsibility__category-card--org .responsibility__category-card-illust {
+  width: 140px;
+}
+
+.responsibility__category-card--talent .responsibility__category-card-illust {
+  width: 130px;
+}
+
+.responsibility__category-card--leader .responsibility__category-card-illust {
+  width: 110px;
+}
+
+/* --- 下部（白背景 + V字上端 + テキスト） --- */
+.responsibility__category-card-bottom {
+  background: #fff;
+  padding: 64px 0px 40px;
+  text-align: center;
+  clip-path: polygon(0 0, 50% 50px, 100% 0, 100% 100%, 0 100%);
+  margin-top: -50px;
+  flex: 1;
+}
+
+.responsibility__category-card-title {
+  font-family: var(--font-en);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 40px;
+  letter-spacing: -0.8px;
+  color: var(--mono-800);
+  margin-bottom: 8px;
+}
+
+.responsibility__category-card-sub {
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+/* --- カード色テーマ（カード全体の背景 + border） --- */
+.responsibility__category-card--engage {
+  border-color: var(--engage01-lighter);
+  background: var(--engage01-lighter);
+}
+
+.responsibility__category-card--org {
+  border-color: var(--org-lightest);
+  background: var(--org-lightest);
+}
+
+.responsibility__category-card--talent {
+  border-color: var(--talent01-light);
+  background: var(--talent01-light);
+}
+
+.responsibility__category-card--leader {
+  border-color: var(--leader-light);
+  background: var(--leader-light);
+}
+
+/* ============================================================
+   6カラム カード（HR施策カード）
+   ============================================================ */
+.responsibility__card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 360px);
+  gap: 14px;
+  justify-content: center;
+  margin-bottom: 24px;
+  max-width: 1108px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.responsibility__card {
+  background: #fff;
+  border: 3px solid var(--resp-light);
+  padding: 40px 24px 24px;
+  text-align: center;
+}
+
+/* --- カードアイコン --- */
+.responsibility__card-icon {
+  margin-bottom: 56px;
+}
+
+.responsibility__card-icon img {
+  width: 100px;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+/* --- カードタイトル --- */
+.responsibility__card-title {
+  font-family: var(--font-ja);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 100%;
+  color: var(--mono-800);
+  margin-bottom: 12px;
+  text-align: left;
+}
+
+/* --- カードテキスト --- */
+.responsibility__card-text {
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: left;
+}
+
+/* --- 注釈 --- */
+.responsibility__note {
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  max-width: 1108px;
+  margin: 0 auto;
+}
+
+/* ============================================================
+   Section 2: HRの組織体制
+   ============================================================ */
+.responsibility__system {
+  padding: 80px 0 64px;
+}
+
+.responsibility__system-inner {
+  max-width: 1234px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.responsibility__system-chart {
+  max-width: 960px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.responsibility__system-chart img {
+  width: 100%;
+  height: auto;
+}
+
+/* ============================================================
+   Section 3: 取り組み紹介
+   ============================================================ */
+.responsibility__initiatives {
+  padding: 80px 0 64px;
+}
+
+.responsibility__initiatives-inner {
+  max-width: 1189px;
+  margin: 0 auto;
+}
+
+/* --- 取り組みブロック --- */
+.responsibility__initiative-block {
+  margin-top: 64px;
+}
+
+/* --- カテゴリ見出し（アイコン + タイトル） --- */
+.responsibility__initiative-category {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.responsibility__initiative-category-icon {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.responsibility__initiative-category-title {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 100%;
+  letter-spacing: -0.4px;
+  color: var(--resp-hover);
+}
+
+/* --- サブタイトル --- */
+.responsibility__initiative-title {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 100%;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 32px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--mono-300);
+  display: inline-block;
+}
+
+/* --- 2カラム --- */
+.responsibility__initiative-columns {
+  display: flex;
+  gap: 0;
+}
+
+.responsibility__initiative-col-left {
+  flex: 1;
+  padding-right: 24px;
+  border-right: 1px dashed var(--mono-500);
+}
+
+.responsibility__initiative-text {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 16px;
+}
+
+.responsibility__initiative-text:last-child {
+  margin-bottom: 0;
+}
+
+.responsibility__initiative-col-right {
+  width: 564px;
+  flex-shrink: 0;
+  padding-left: 32px;
+}
+
+/* --- ねらいボックス --- */
+.responsibility__initiative-box {
+  background: var(--resp-bg);
+  padding: 24px;
+}
+
+.responsibility__initiative-box-label {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 100%;
+  color: var(--resp-hover);
+  margin-bottom: 16px;
+}
+
+.responsibility__initiative-box-list {
+  list-style: none;
+}
+
+.responsibility__initiative-box-list li {
+  font-family: var(--font-ja);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.7;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  padding-left: 16px;
+  position: relative;
+}
+
+.responsibility__initiative-box-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  background: var(--resp-hover);
+  border-radius: 50%;
+}
+
+.responsibility__initiative-box-arrow {
+  text-align: center;
+  margin: 12px 0;
+}
+
+.responsibility__initiative-box-result {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  border: 3px solid var(--mono-500);
+  background: #fff;
+  padding: 8px;
+  max-width: 433px;
+  margin: 0 auto;
+}
+
+/* --- 写真3カラム --- */
+.responsibility__initiative-photos {
+  display: grid;
+  grid-template-columns: repeat(3, 384px);
+  gap: 16px;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.responsibility__initiative-photos img {
+  width: 384px;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* --- リード文（太字） --- */
+.responsibility__initiative-lead {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 155%;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 32px;
+}
+
+/* --- STEPカード 3カラム --- */
+.responsibility__step-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 384px);
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.responsibility__step-card-header {
+  background: var(--resp-bg);
+  padding: 8px 16px;
+}
+
+.responsibility__step-card-label {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 165%;
+  letter-spacing: -0.4px;
+  color: var(--resp-green);
+}
+
+.responsibility__step-card-body {
+  padding: 16px;
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.responsibility__step-card-body strong {
+  font-weight: 600;
+}
+
+.responsibility__step-card-list {
+  list-style: none;
+  margin-top: 12px;
+}
+
+.responsibility__step-card-list li {
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  padding-left: 12px;
+  position: relative;
+  margin-bottom: 4px;
+  display: flex;
+  gap: 0.3em;
+}
+
+.responsibility__step-card-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  background: var(--resp-hover);
+  border-radius: 50%;
+}
+
+.responsibility__step-card-list li strong {
+  font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* --- 図（山の図解など） --- */
+.responsibility__initiative-diagram {
+  text-align: center;
+}
+
+.responsibility__initiative-diagram img {
+  width: 100%;
+  height: auto;
+}
+
+/* ============================================================
+   HR広報の強化 — 追加スタイル
+   ============================================================ */
+/* talentbook画像エリア */
+.responsibility__talentbook-image {
+  margin-bottom: 12px;
+}
+
+.responsibility__talentbook-image img {
+  width: 100%;
+  height: auto;
+}
+
+/* 外部リンク（キャプション） */
+.responsibility__external-link {
+  text-align: left;
+}
+
+.responsibility__external-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--engage02);
+  text-decoration: none;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--engage02);
+  transition: opacity 0.2s;
+}
+
+.responsibility__external-link a:hover {
+  opacity: 0.7;
+}
+
+.responsibility__external-link a img {
+  width: 14px;
+  height: 14px;
+  margin-bottom: 0;
+  flex-shrink: 0;
+}
+
+/* initiative-title の間隔付きバリエーション */
+.responsibility__initiative-title--spaced {
+  margin-top: 80px;
+}
+
+/* テキストブロック（リード文の連続） */
+.responsibility__initiative-text-block {
+  margin-bottom: 40px;
+}
+
+/* レポート3カラム */
+.responsibility__report-grid {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.responsibility__report-item {
+  text-align: left;
+}
+
+.responsibility__report-item img {
+  height: 238px;
+  width: auto;
+  margin-bottom: 12px;
+  display: block;
+}
+
+/* ============================================================
+   区切り線 + MHIグループのHR活動 見出し
+   ============================================================ */
+.responsibility__divider {
+  border: none;
+  border-top: 1px dashed var(--mono-500);
+  max-width: 1169px;
+  margin: 64px auto;
+}
+
+.responsibility__activity-heading {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 100%;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 32px;
+}
+
+/* ============================================================
+   社外からの評価
+   ============================================================ */
+.responsibility__awards {
+  margin-top: 64px;
+}
+
+.responsibility__awards-lead {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 155%;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.responsibility__awards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px 48px;
+  padding: 0 56px;
+  margin-bottom: 140px;
+}
+
+.responsibility__award-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.responsibility__award-icon {
+  width: 90px;
+  height: auto;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.responsibility__award-body {
+  flex: 1;
+}
+
+.responsibility__award-title {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 8px;
+}
+
+.responsibility__award-text {
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.responsibility__external-link {
+  text-align: left;
+}

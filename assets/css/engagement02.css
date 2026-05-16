@@ -1,0 +1,573 @@
+@charset "UTF-8";
+/* ============================================================
+   Engagement Vol.2 — Page-specific styles
+   BEM naming: .engagement02__[element]
+   ============================================================ */
+/* ---------- Override: ext-link font-weight for this page .engagement02__concept-diagram
+
+---------- */
+/* ============================================================
+   CONCEPT DIAGRAM (856px image below statement)
+   ============================================================ */
+.engagement02__concept-diagram {
+  width: 856px;
+  height: auto;
+  margin: 64px auto;
+}
+
+/* ============================================================
+   POLICY SECTION (lead text + blue-bordered box)
+   ============================================================ */
+.engagement02__policy {
+  padding: 140px 40px 80px;
+}
+
+.engagement02__policy-lead {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.7;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  margin-bottom: 48px;
+}
+
+/* --- Policy box (gray bg, no border) --- */
+.engagement02__policy-box {
+  max-width: 960px;
+  margin: 0 auto;
+  background: var(--mono-100);
+}
+
+.health-policy {
+  padding: 50px 0 50px 80px;
+}
+
+.engagement02__policy-box-title {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.engagement02__policy-box-title-inner {
+  display: inline-block;
+  padding-bottom: 4px;
+  border-bottom: 1px dashed var(--mono-500);
+}
+
+/* --- Policy rows (label + content) --- */
+.engagement02__policy-row {
+  display: flex;
+  align-items: baseline;
+  gap: 38px;
+  margin: 0 0 24px 36px;
+}
+
+.engagement02__policy-row:last-child {
+  margin-bottom: 0;
+}
+
+.engagement02__policy-row--action {
+  align-items: flex-start;
+}
+
+.engagement02__policy-label {
+  font-family: var(--font-ja);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--engage02);
+  flex-shrink: 0;
+  text-underline-offset: 4px;
+}
+
+.engagement02__policy-text {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+/* --- Numbered action list --- */
+.engagement02__policy-list {
+  list-style: none;
+  padding: 0;
+  margin-left: 8px;
+}
+
+.engagement02__policy-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 12px;
+}
+
+.engagement02__policy-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* ============================================================
+   SAFETY SECTION (安全)
+   ============================================================ */
+.engagement02__safety {
+  padding: 40px;
+}
+
+/* --- 2030 State box (reuses policy-box base) --- */
+.engagement02__state-box {
+  padding: 56px;
+}
+
+.engagement02__state-lead {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.engagement02__state-checklist {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.engagement02__state-check-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--engage02);
+  background: #fff;
+  padding: 12px 16px;
+  margin-bottom: 12px;
+}
+
+.engagement02__state-check-item:last-child {
+  margin-bottom: 0;
+}
+
+.engagement02__state-check-item .strategy-common__pentagon-num--sm {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+.engagement02__safety .strategy-common__note {
+  max-width: 960px;
+  margin: 16px auto 80px;
+}
+
+/* ============================================================
+   SAFETY INITIATIVES (「安全衛生」への取り組み紹介)
+   ============================================================ */
+.engagement02__safety .strategy-common__section-lead {
+  margin-bottom: 56px;
+}
+
+.engagement02__safety-initiatives-title {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  margin: 64px 0 40px;
+}
+
+.engagement02__safety-initiatives-title-inner {
+  display: inline-block;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--mono-300);
+}
+
+/* --- 2-column card grid --- */
+.engagement02__safety-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  max-width: 1234px;
+  margin: 0 auto 15px;
+}
+
+.engagement02__safety-card {
+  border: 3px solid var(--engage02-lighter);
+  padding: 24px 24px;
+}
+
+.engagement02__safety-card-title {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 16px;
+}
+
+.engagement02__safety-card-images {
+  display: flex;
+  gap: 16px;
+}
+
+.engagement02__safety-card-images img {
+  flex: 1;
+  /* width: 0;*/
+  width: 100%;
+  height: auto;
+}
+
+.engagement02__safety-card-images {
+  display: flex;
+  gap: 16px;
+}
+
+.engagement02__safety-card-images .image-item {
+  flex: 1;
+  text-align: center;
+}
+
+.image-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.image-item figcaption {
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.engagement02__safety-card-body {
+  font-family: var(--font-ja);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.7;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 16px;
+}
+
+.engagement02__safety-card-photo img {
+  width: 360px;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* --- Chemical management (full-width card) --- */
+.engagement02__safety-chemical {
+  max-width: 1234px;
+  margin: 0 auto 40px;
+  border: 3px solid var(--engage02-lighter);
+  padding: 24px;
+}
+
+.engagement02__safety-chemical-inner {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.engagement02__safety-chemical-text {
+  width: 570px;
+  flex-shrink: 0;
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.7;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.engagement02__safety-chemical-text p {
+  margin-bottom: 16px;
+}
+
+.engagement02__safety-chemical-text p:last-child {
+  margin-bottom: 0;
+}
+
+.engagement02__safety-chemical-logos {
+  flex: 1;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: center;
+}
+
+.engagement02__safety-chemical-logos img {
+  width: 257px;
+  height: auto;
+}
+
+/* --- Safety Navi footer --- */
+.engagement02__safety-navi {
+  max-width: 1234px;
+  margin: 0 auto;
+}
+
+.engagement02__safety-navi-text {
+  font-family: var(--font-ja);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 12px;
+}
+
+.engagement02__safety-navi-logos {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.engagement02__safety-navi-logos img {
+  width: 450px;
+  height: auto;
+}
+
+/* ============================================================
+   HEALTH SECTION (健康)
+   ============================================================ */
+.engagement02__health {
+  padding: 80px 40px 180px;
+}
+
+/* --- State box override for health (wider padding) --- */
+.engagement02__state-box--health {
+  max-width: 960px;
+  padding: 40px;
+}
+
+/* --- Health diagram (image) --- */
+.engagement02__health-diagram {
+  max-width: 840px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.engagement02__health-diagram img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* --- Health goals (numbered list) --- */
+.engagement02__health-goals {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-width: 840px;
+  margin-left: 40px;
+}
+
+.engagement02__health-goals li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-family: var(--font-ja);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.engagement02__health-goals li:last-child {
+  margin-bottom: 0;
+}
+
+/* ============================================================
+   HEALTH INITIATIVES (「健康経営」への取り組み紹介)
+   ============================================================ */
+/* --- Full-width health card --- */
+.engagement02__health-card {
+  border: 3px solid var(--engage02-lighter);
+  padding: 24px 24px;
+}
+
+.engagement02__health-card--full {
+  max-width: 1234px;
+  margin: 0 auto 15px;
+}
+
+/* Split card: upper white padding + lower full-width bg */
+.engagement02__health-card--split {
+  padding: 0;
+  overflow: visible;
+  position: relative;
+}
+
+.engagement02__health-card-upper {
+  padding: 24px 24px;
+}
+
+.engagement02__health-card-body {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.7;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 12px;
+}
+
+/* --- Health declaration box (light blue bg, inner centered) --- */
+.engagement02__health-declaration {
+  background: var(--engage02-bg);
+  overflow: visible;
+}
+
+.engagement02__health-declaration-inner {
+  display: flex;
+  gap: 40px;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.engagement02__health-declaration-text {
+  flex: 1;
+}
+
+.engagement02__health-declaration-label {
+  font-family: var(--font-ja);
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 12px;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--engage02) 60%, #fff);
+  text-decoration-style: dashed;
+  text-underline-offset: 4px;
+}
+
+.engagement02__health-declaration-title {
+  font-family: var(--font-ja);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--engage02);
+  margin: 8px 0;
+}
+
+.engagement02__health-declaration-body {
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.7;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.engagement02__health-declaration-image {
+  flex-shrink: 0;
+  width: 280px;
+  align-self: flex-start;
+  margin-top: -80px;
+}
+
+.engagement02__health-declaration-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- Health grid (reuses safety-grid) --- */
+.engagement02__health-grid {
+  max-width: 1234px;
+}
+
+.engagement02__health-card-images {
+  display: flex;
+  gap: 14px;
+  margin-top: auto;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.engagement02__health-card-images.engagement02__health-card-images--center {
+  justify-content: center;
+}
+
+.engagement02__health-card-images img {
+  flex: none;
+  width: 146px;
+  height: auto;
+}
+
+.engagement02__health-card-images--center img {
+  width: 400px;
+}
+
+/* --- Smokefree section --- */
+.engagement02__health-smokefree {
+  padding: 24px 24px;
+}
+
+.engagement02__health-smokefree-inner {
+  display: flex;
+  gap: 0;
+}
+
+.engagement02__health-smokefree-left {
+  flex: 1;
+  padding-right: 32px;
+  border-right: 1px dashed var(--engage02);
+}
+
+.engagement02__health-smokefree-right {
+  flex: 1;
+  padding-left: 32px;
+  margin-top: 30px;
+}
+
+.engagement02__health-smokefree-images {
+  display: flex;
+  gap: 14px;
+  margin-top: 12px;
+}
+
+.engagement02__health-smokefree-images img {
+  width: 250px;
+  height: auto;
+}
+
+.engagement02__health-smokefree-logo {
+  width: 240px;
+  height: auto;
+  margin-top: 16px;
+  margin-left: auto;
+  display: block;
+}

@@ -1,0 +1,570 @@
+@charset "UTF-8";
+/* ============================================================
+   Talent Vol.2 — Page-specific styles
+   BEM naming: .talent02__[element]
+   ============================================================ */
+/* ============================================================
+   ARROW BANNER SECTION
+   ============================================================ */
+.talent02__arrow-section {
+  position: relative;
+  max-width: 710px;
+  margin: 0 auto 80px;
+  padding-top: 40px;
+}
+
+.talent02__arrow-illust {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-bottom: -20px;
+}
+
+.talent02__arrow-illust img {
+  width: 376px;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* --- Upper row: 2 arrows side by side --- */
+.talent02__arrow-wrap {
+  position: relative;
+  z-index: 1;
+  display: flex;
+}
+
+.talent02__arrow-item {
+  background: var(--mono-500);
+  color: #fff;
+  padding: 26px 36px 16px 56px;
+  min-height: 129px;
+  width: 365px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  clip-path: polygon(0 0, calc(100% - 30px) 0, 100% 50%, calc(100% - 30px) 100%, 0 100%, 30px 50%);
+  margin-left: -20px;
+}
+
+.talent02__arrow-item:first-child {
+  margin-left: 0;
+}
+
+/* --- Bottom row: 1 full-width arrow --- */
+.talent02__arrow-bottom {
+  position: relative;
+  z-index: 1;
+  background: var(--mono-800);
+  color: #fff;
+  padding: 16px 40px;
+  min-height: 129px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  clip-path: polygon(0 0, calc(100% - 30px) 0, 100% 50%, calc(100% - 30px) 100%, 0 100%, 30px 50%);
+  margin-top: 8px;
+}
+
+.talent02__arrow-bottom-inner {
+  text-align: left;
+}
+
+.talent02__arrow-title {
+  font-family: var(--font-ja);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: #fff;
+  margin-bottom: 11px;
+}
+
+.talent02__arrow-desc {
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  color: #fff;
+}
+
+/* ============================================================
+   EVAL INTRO (text + link below arrow-banner)
+   ============================================================ */
+.talent02__eval-intro {
+  max-width: 710px;
+  margin: 64px auto 0;
+  text-align: center;
+}
+
+.talent02__eval-intro-text {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 40px;
+}
+
+.talent02__eval-intro-link {
+  margin-bottom: 40px;
+}
+
+/* ============================================================
+   QUESTIONS DIAGRAM (balloon illustration)
+   ============================================================ */
+.talent02__questions-diagram {
+  max-width: 792px;
+  margin: 40px auto 0;
+  text-align: center;
+}
+
+.talent02__questions-diagram img {
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* ============================================================
+   DIGEST TEXT (bottom of concept-area)
+   ============================================================ */
+.talent02__digest-text {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  margin-top: 56px;
+  margin-bottom: 80px;
+}
+
+/* ============================================================
+   EVAL OVERVIEW (人事評価制度の全体像)
+   ============================================================ */
+.talent02__eval-overview {
+  padding: 180px 40px 80px;
+}
+
+.talent02__eval-overview-diagram {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.talent02__eval-overview-diagram img {
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* ============================================================
+   SHARED DIAGRAM SECTION STYLE
+   (職群等級制度 / 評価制度 / 任用制度 / マネジメント支援)
+   ============================================================ */
+.talent02__section {
+  padding: 140px 40px 80px;
+}
+
+.talent02__section-note {
+  font-family: var(--font-ja);
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.talent02__section-diagram {
+  max-width: 1234px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.talent02__section-diagram--bordered {
+  border: 1px solid var(--mono-500);
+}
+
+.talent02__section-diagram img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.talent02__section-diagram.talent02__section-diagram--md {
+  max-width: 964px;
+  margin-bottom: 80px;
+}
+
+.talent02__section-subtitle-wrap {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.talent02__section-subtitle {
+  display: inline-block;
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  padding-bottom: 4px;
+  background-image: linear-gradient(var(--mono-300), var(--mono-300));
+  background-size: 100% 1px;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+}
+
+/* ============================================================
+   CERTIFICATION (その他の認定制度)
+   ============================================================ */
+.talent02__certification {
+  max-width: 1234px;
+  margin: 8px auto 0;
+  border: 1px solid var(--mono-500);
+  padding: 16px 12px;
+}
+
+.talent02__certification-label {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 12px;
+}
+
+.talent02__certification-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.talent02__certification-item {
+  background: var(--talent02);
+  font-family: var(--font-ja);
+  font-size: 18px;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.talent02__certification-sub {
+  font-size: 13px;
+  font-weight: 300;
+}
+
+.talent02__certification-note {
+  max-width: 1234px;
+  margin: 8px auto 0;
+  font-family: var(--font-ja);
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: right;
+}
+
+/* ============================================================
+   CALLOUT (引用ブロック — background image with text overlay)
+   Background image includes: quote marks + icon + cream bg
+   Text is placed via HTML on top.
+   ============================================================ */
+.talent02__callout {
+  max-width: 964px;
+  margin: 80px auto 0;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+}
+
+.talent02__callout-item {
+  width: 493px;
+  min-height: 115px;
+  flex-shrink: 0;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 24px 0px 24px 120px;
+}
+
+.talent02__callout--pair .talent02__callout-item {
+  width: auto;
+  flex: 1;
+  padding-left: 120px;
+}
+
+.talent02__callout-item--sm {
+  width: 600px;
+}
+
+.talent02__callout-item--xs {
+  width: 400px;
+}
+
+.talent02__callout-text {
+  font-family: var(--font-ja);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+/* ============================================================
+   SUPPORT CARD GRID (キャリアマネジメント支援)
+   ============================================================ */
+.talent02__support-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 1112px;
+  margin: 0 auto;
+}
+
+.talent02__support-card {
+  border: 3px solid var(--talent02);
+  padding: 56px 24px 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.talent02__support-card-icon {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.talent02__support-card-icon img {
+  width: 114px;
+  height: 94px;
+  display: inline-block;
+}
+
+.talent02__support-card-title {
+  font-family: var(--font-ja);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 16px;
+}
+
+.talent02__support-card-body {
+  font-family: var(--font-ja);
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 1.7;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  flex: 1;
+}
+
+.talent02__support-card-links {
+  margin-top: 16px;
+}
+
+.talent02__support-card-note {
+  font-family: var(--font-ja);
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-top: 8px;
+}
+
+/* ============================================================
+   CAREER SUPPORT (キャリア支援のための制度 — yellow bg area)
+   ============================================================ */
+.talent02__career-support {
+  background: var(--mono-100);
+  padding: 140px 40px 240px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15vw), 50% 100%, 0 calc(100% - 15vw));
+  margin: 140px 0;
+}
+
+.talent02__career-support-body {
+  max-width: 711px;
+  margin: 40px auto 0;
+}
+
+.talent02__career-support-text {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.8;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 32px;
+}
+
+.talent02__career-support-links {
+  margin-bottom: 8px;
+}
+
+.talent02__career-support-links .talent02__career-support-note {
+  font-family: var(--font-ja);
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin-bottom: 8px;
+}
+
+.talent02__career-illust-block {
+  margin: 140px auto 0;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.talent02__career-illust {
+  flex-shrink: 0;
+}
+
+.talent02__career-illust img {
+  width: 360px;
+  height: auto;
+}
+
+.talent02__career-illust-text {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  flex: 1;
+}
+
+.talent02__career-illust-text p {
+  margin-bottom: 24px;
+}
+
+/* ============================================================
+   WAVE DIVIDER
+   ============================================================ */
+.talent02__wave-divider {
+  max-width: 963px;
+  margin: 0 auto;
+  height: 80px;
+  background: url("/assets/images/talent02/divider-wave.svg") center center no-repeat;
+  background-size: contain;
+}
+
+/* ============================================================
+   LEAVE SECTION (休職・短時間勤務制度)
+   ============================================================ */
+.talent02__leave-section {
+  max-width: 968px;
+  margin: 0 auto 240px;
+}
+
+.talent02__leave-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 60px;
+  margin-bottom: 56px;
+}
+
+.talent02__leave-info {
+  flex: 1;
+}
+
+.talent02__leave-title {
+  display: inline-block;
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  padding-bottom: 4px;
+  background-image: linear-gradient(var(--mono-300), var(--mono-300));
+  background-size: 100% 1px;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  margin-bottom: 16px;
+}
+
+.talent02__leave-desc {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.talent02__leave-note {
+  font-family: var(--font-ja);
+  font-size: 12px;
+  font-weight: 300;
+  line-height: 1.5;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  margin: 12px 40px 0 0;
+  padding-left: 1em;
+  text-indent: -1em;
+}
+
+.talent02__leave-table {
+  flex-shrink: 0;
+  width: 573px;
+  border-collapse: collapse;
+  border-top: 1px solid var(--mono-300);
+  border-bottom: 1px solid var(--mono-300);
+}
+
+.talent02__leave-table th,
+.talent02__leave-table td {
+  font-family: var(--font-ja);
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  padding: 12px 16px;
+  text-align: left;
+  height: 48px;
+  border: none;
+  border-bottom: 1px solid var(--mono-300);
+}
+
+.talent02__leave-table tr:last-child th,
+.talent02__leave-table tr:last-child td {
+  border-bottom: none;
+}
+
+.talent02__leave-table tr:nth-child(odd) th,
+.talent02__leave-table tr:nth-child(odd) td {
+  background: var(--talent02-bg);
+}
+
+.talent02__leave-table tr:nth-child(even) th,
+.talent02__leave-table tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--talent02-bg) 50%, transparent);
+}
+
+.talent02__leave-table th {
+  width: 100px;
+}

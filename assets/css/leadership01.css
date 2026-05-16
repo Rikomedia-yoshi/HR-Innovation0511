@@ -1,0 +1,301 @@
+@charset "UTF-8";
+/* ============================================================
+   Leadership — Page-specific styles
+   BEM naming: .leadership__[element]
+   ============================================================ */
+/* ============================================================
+   PYRAMID SECTION (concept-area内)
+   ============================================================ */
+.leadership__pyramid {
+  max-width: 824px;
+  margin: 0 auto;
+  padding: 0 40px 40px;
+}
+
+.leadership__pyramid-title {
+  font-family: var(--font-ja);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--leader-hover);
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.leadership__pyramid-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 0;
+  margin-bottom: 30px;
+}
+
+.leadership__pyramid-img {
+  flex: 0 0 65%;
+}
+
+.leadership__pyramid-img img {
+  width: 100%;
+  height: auto;
+}
+
+.leadership__pyramid-boxes {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  /* ▼ ボックス上位置の微調整用 ▼ */
+  margin-top: 70px;
+}
+
+.leadership__pyramid-box {
+  background: var(--leader-bg);
+  border-radius: 4px;
+  padding: 12px 16px;
+}
+
+.leadership__pyramid-box-heading {
+  font-family: var(--font-ja);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--mono-800);
+  margin-bottom: 8px;
+}
+
+.leadership__pyramid-box-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.leadership__pyramid-box-list li {
+  font-family: var(--font-ja);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.5;
+  color: var(--mono-800);
+  padding-left: 14px;
+  position: relative;
+}
+
+.leadership__pyramid-box-list li::before {
+  content: "";
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--leader-hover);
+  position: absolute;
+  left: 0;
+  top: 7px;
+}
+
+/* ============================================================
+   CONTENT BLOCKS（concept-area外：発掘・育成）
+   ============================================================ */
+.leadership__content {
+  padding: 140px 0 80px;
+}
+
+.leadership__content-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.leadership__block {
+  display: flex;
+  align-items: flex-start;
+  gap: 35px;
+}
+
+.leadership__block-icon {
+  flex-shrink: 0;
+  width: 106px;
+}
+
+.leadership__block-icon img {
+  width: 106px;
+  height: 106px;
+}
+
+.leadership__block-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.leadership__block-heading {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--mono-800);
+  margin-bottom: 8px;
+}
+
+.leadership__block-text {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.7;
+  color: var(--mono-800);
+}
+
+.leadership__block-text p + p {
+  margin-top: 16px;
+}
+
+/* ============================================================
+   PROGRAM SECTION（研修プログラム（一例））
+   ============================================================ */
+.leadership__program {
+  padding-top: 80px;
+  margin-bottom: 180px;
+}
+
+.leadership__program-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.leadership__program-heading {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.leadership__program-heading-inner {
+  display: inline-block;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--mono-300);
+}
+
+.leadership__program-card {
+  background: var(--leader-card-bg);
+  border-radius: 4px;
+  padding: 40px;
+  margin-bottom: 24px;
+}
+
+.leadership__program-card-title {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--mono-800);
+  margin-bottom: 4px;
+}
+
+.leadership__program-card-sub {
+  font-family: var(--font-en);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.043px;
+  color: var(--leader-hover);
+  margin-bottom: 20px;
+}
+
+.leadership__program-card-text {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.7;
+  color: var(--mono-800);
+  margin-bottom: 24px;
+}
+
+.leadership__program-card-text p + p {
+  margin-top: 16px;
+}
+
+.leadership__program-card-labels {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+.leadership__program-card-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.leadership__program-card-label strong {
+  font-family: var(--font-en);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 21px;
+  letter-spacing: -0.42px;
+  color: var(--mono-800);
+}
+
+.leadership__program-card-label-note {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.leadership__program-card-photo {
+  width: 499px;
+  margin-top: 20px;
+  margin-left: auto;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.leadership__program-card-photo img {
+  width: 100%;
+  height: auto;
+}
+
+/* ============================================================
+   RIJI BOX（理事の新設）
+   ============================================================ */
+.leadership__riji-box {
+  background: var(--mono-100);
+  padding: 40px;
+  margin-top: 160px;
+}
+
+.leadership__riji-heading {
+  font-family: var(--font-ja);
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.leadership__riji-heading-inner {
+  display: inline-block;
+  padding-bottom: 4px;
+  border-bottom: 1px dashed var(--mono-500);
+}
+
+.leadership__riji-text {
+  font-family: var(--font-ja);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: -0.4px;
+  color: var(--mono-800);
+}
+
+.leadership__riji-text p + p {
+  margin-top: 16px;
+}
