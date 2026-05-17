@@ -449,7 +449,7 @@
 .engagement02__health-declaration-inner {
   display: flex;
   gap: 40px;
-  max-width: 800px;
+  max-width: 900px;
   margin: 0 auto;
   padding: 40px 0;
 }
@@ -461,7 +461,7 @@
 .engagement02__health-declaration-label {
   font-family: var(--font-ja);
   font-size: 14px;
-  font-weight: 300;
+  font-weight: 600;
   line-height: 1;
   letter-spacing: -0.4px;
   color: var(--mono-800);
@@ -479,7 +479,7 @@
   line-height: 1;
   letter-spacing: -0.4px;
   color: var(--engage02);
-  margin: 8px 0;
+  margin: 24px 0 8px -12px;
 }
 
 .engagement02__health-declaration-body {
@@ -491,18 +491,6 @@
   color: var(--mono-800);
 }
 
-.engagement02__health-declaration-image {
-  flex-shrink: 0;
-  width: 280px;
-  align-self: flex-start;
-  margin-top: -80px;
-}
-
-.engagement02__health-declaration-image img {
-  width: 100%;
-  height: auto;
-  display: block;
-}
 
 /* --- Health grid (reuses safety-grid) --- */
 .engagement02__health-grid {
@@ -554,14 +542,12 @@
 }
 
 .engagement02__health-smokefree-images {
-  display: flex;
-  gap: 14px;
-  margin-top: 12px;
+    margin-top: 12px;
 }
 
 .engagement02__health-smokefree-images img {
-  width: 250px;
-  height: auto;
+    width: 100%; 
+    height: auto;
 }
 
 .engagement02__health-smokefree-logo {
@@ -570,4 +556,9 @@
   margin-top: 16px;
   margin-left: auto;
   display: block;
+}
+
+
+strong {
+    font-weight: 900;
 }

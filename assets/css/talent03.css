@@ -97,7 +97,7 @@
 /* --- Body text --- */
 .talent03__subsection-body {
     max-width: 1000px;
-    margin: 0 auto 16px;
+    margin: -8px auto 16px;
     font-family: var(--font-ja);
     font-size: 18px;
     font-weight: 600;
@@ -335,7 +335,7 @@
 }
 
 .talent03__referral-table th {
-    width: 260px;
+    width: 240px;
     font-weight: 600;
 }
 
@@ -358,12 +358,12 @@
     font-size: 14px;
 }
 
-/* note内のリンクは親のフォントスタイルを継承 */
+/* note内のリンクは親のフォントスタイルを継承（colorは除く） */
 .strategy-common__note .strategy-common__ext-link {
     font-size: inherit;
     font-weight: inherit;
     font-family: inherit;
     letter-spacing: inherit;
     line-height: inherit;
-    color: inherit;
+    padding-bottom: 0px;
 }

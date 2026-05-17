@@ -43,7 +43,7 @@
 .talent01__arrow-item {
     background: var(--mono-800);
     color: #fff;
-    padding: 40px 24px 40px 80px;
+    padding: 40px 30px 30px 80px;
     min-height: 172px;
     flex: 1;
     display: flex;
@@ -404,13 +404,13 @@
    ============================================================ */
 .talent01__diagram-box {
     background: var(--mono-100);
-    margin: 120px;
-    padding: 40px 0;
+   margin: 120px;
+  padding: 0;
     text-align: center;
 }
 
 .talent01__diagram-box img {
-    max-width: 700px;
+    max-width: 900px;
     width: 100%;
     height: auto;
     display: block;

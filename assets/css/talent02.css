@@ -179,6 +179,7 @@
   color: var(--mono-800);
   text-align: center;
   margin-bottom: 40px;
+margin-top: -30px; 
 }
 
 .talent02__section-diagram {
@@ -205,7 +206,7 @@
 
 .talent02__section-subtitle-wrap {
   text-align: center;
-  margin-bottom: 24px;
+  margin-bottom: 18px;
 }
 
 .talent02__section-subtitle {
@@ -364,7 +365,7 @@
   line-height: 1.4;
   letter-spacing: -0.4px;
   color: var(--mono-800);
-  margin-bottom: 16px;
+  margin-bottom: 4px;
 }
 
 .talent02__support-card-body {
@@ -396,8 +397,8 @@
    ============================================================ */
 .talent02__career-support {
   background: var(--mono-100);
-  padding: 140px 40px 240px;
-  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15vw), 50% 100%, 0 calc(100% - 15vw));
+  padding: 140px 40px 280px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10vw), 50% 100%, 0 calc(100% - 10vw));
   margin: 140px 0;
 }
 
@@ -427,7 +428,7 @@
   line-height: 1;
   letter-spacing: -0.4px;
   color: var(--mono-800);
-  margin-bottom: 8px;
+ margin: 4px 0 16px;
 }
 
 .talent02__career-illust-block {
